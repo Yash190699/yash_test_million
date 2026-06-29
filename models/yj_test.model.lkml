@@ -43,8 +43,13 @@ explore: commits {
     relationship: one_to_many
   }
 }
+explore: +commits {
+  label: "test-hub"
+  view_label: "test_hubbbbb"
+}
 
 explore: files {}
+
 
 explore: sample_commits {
   join: sample_commits__parent {
